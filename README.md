@@ -70,7 +70,7 @@ Lovely Professional University | CGPA: 7.55
 
 ## 📈 GitHub Stats
 
-![Satyam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=satyamsingh1812&show_icons=true&theme=default)
+![Satyam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SatyamSinghCSE&show_icons=true&theme=default)
 
 ---
 
