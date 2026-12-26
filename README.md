@@ -64,7 +64,7 @@ Lovely Professional University | CGPA: 7.55
 
 - 📧 Email: [satyamsingh.dev8@gmail.com](mailto:satyamsingh.dev8@gmail.com)
 - 📍 Location: Delhi, India
-- 💼 [LinkedIn](https://www.linkedin.com/in/satyamsingh1812)
+- 💼 [LinkedIn](https://www.linkedin.com/in/satyamsinghcse)
 
 ---
 
